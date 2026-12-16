@@ -1,5 +1,29 @@
 # Changelog
 
+## [1.1.0](https://github.com/equinor/lcm/compare/v1.0.2...v1.1.0) (2026-12-16)
+
+
+### Features
+
+* **nginx:** add Permissions-Policy and Cross-Origin-Opener-Policy ([4e6a850](https://github.com/equinor/lcm/commit/4e6a850cad777eef5383d9226bd4163e3d437666))
+
+
+### Bug Fixes
+
+* **nginx:** drop preload from HSTS header ([35436d1](https://github.com/equinor/lcm/commit/35436d16acc4ac74c7073e3c73bd53659bc28807))
+* **nginx:** send security headers on all responses ([b6a767b](https://github.com/equinor/lcm/commit/b6a767b6b790dcd0ee7a6702914e987019c21ae8))
+
+
+### Miscellaneous Chores
+
+* **deps:** bump the npm-minor-patch group in /web with 8 updates ([ddff690](https://github.com/equinor/lcm/commit/ddff6901f773a051be832da30ad1493e3436bc4b))
+
+
+### Code Refactoring
+
+* **csp:** keep dev-only React Refresh hash out of production CSP ([2bfb1b3](https://github.com/equinor/lcm/commit/2bfb1b3c1f9d122d96c157f6bc5b9dd7171139c0))
+* **nginx:** move CSP into its own include file ([e8544e5](https://github.com/equinor/lcm/commit/e8544e5396cb85503cbaf3f5ac3c1ba1cc1fb8f8))
+
 ## [1.0.2](https://github.com/equinor/lcm/compare/v1.0.1...v1.0.2) (2026-11-06)
 
 
